@@ -1,11 +1,14 @@
 import React, { useLayoutEffect } from 'react';
 import { View, Text, FlatList, Pressable, StyleSheet } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useItems } from '../ItemsContext';
 import { daysLeft, statusFor, daysText, formatPrice, sortItems, STATUS_COLORS } from '../rules';
 
 export default function ListScreen({ navigation }) {
   const { items } = useItems();
   const sorted = sortItems(items);
+  // Space taken by the phone's navigation bar, so the button stays above it.
+  const insets = useSafeAreaInsets();
 
   // Title shows the number of items, e.g. "PocketPantry (6)".
   useLayoutEffect(() => {
@@ -35,7 +38,9 @@ export default function ListScreen({ navigation }) {
       ) : (
         <FlatList data={sorted} keyExtractor={(i) => i.id} renderItem={renderItem} />
       )}
-      <Pressable style={styles.addButton} onPress={() => navigation.navigate('Form')}>
+      <Pressable
+        style={[styles.addButton, { marginBottom: 16 + insets.bottom }]}
+        onPress={() => navigation.navigate('Form')}>
         <Text style={styles.addText}>+ Add item</Text>
       </Pressable>
     </View>

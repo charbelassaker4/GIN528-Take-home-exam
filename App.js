@@ -1,6 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ItemsProvider } from './src/ItemsContext';
 import ListScreen from './src/screens/ListScreen';
 import FormScreen from './src/screens/FormScreen';
@@ -10,6 +11,7 @@ const Stack = createNativeStackNavigator();
 
 export default function App() {
   return (
+    <SafeAreaProvider>
     <ItemsProvider>
       <NavigationContainer>
         <Stack.Navigator>
@@ -24,5 +26,6 @@ export default function App() {
       </NavigationContainer>
       <StatusBar style="auto" />
     </ItemsProvider>
+    </SafeAreaProvider>
   );
 }
