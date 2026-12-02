@@ -1,20 +1,28 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { ItemsProvider } from './src/ItemsContext';
+import ListScreen from './src/screens/ListScreen';
+import FormScreen from './src/screens/FormScreen';
+import DetailScreen from './src/screens/DetailScreen';
+
+const Stack = createNativeStackNavigator();
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+    <ItemsProvider>
+      <NavigationContainer>
+        <Stack.Navigator>
+          <Stack.Screen name="List" component={ListScreen} options={{ title: 'PocketPantry' }} />
+          <Stack.Screen
+            name="Form"
+            component={FormScreen}
+            options={({ route }) => ({ title: route.params?.id ? 'Edit item' : 'Add item' })}
+          />
+          <Stack.Screen name="Detail" component={DetailScreen} options={{ title: 'Details' }} />
+        </Stack.Navigator>
+      </NavigationContainer>
       <StatusBar style="auto" />
-    </View>
+    </ItemsProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
