@@ -54,7 +54,9 @@ npm install
 npx expo run:android      # builds and opens the app on the running emulator / connected phone
 ```
 
-or `npx expo start` and press `a` (Android emulator).
+or, without building: `npx expo start`, then scan the QR code with the **Expo Go** app on an Android phone (same Wi-Fi), or press `a` to open it on the Android emulator.
+
+Or install the APK directly on an Android phone (link in the submission).
 
 ## How to run the tests
 
