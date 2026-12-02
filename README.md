@@ -66,13 +66,13 @@ Tests cover: status for −1, 0, 2 (threshold) and 3 (threshold + 1) days; sort 
 
 ## Screenshots
 
-| List | Add / Edit (validation) | Detail | Delete dialog |
-|---|---|---|---|
-| ![List](screenshots/list.png) | ![Form](screenshots/form.png) | ![Detail](screenshots/detail.png) | ![Delete](screenshots/delete.png) |
-
-| Empty list | Barcode found | Product not found |
+| List (sorted, 3 statuses) | Add – validation errors | Edit |
 |---|---|---|
-| ![Empty](screenshots/empty.png) | ![Found](screenshots/lookup-found.png) | ![Not found](screenshots/lookup-notfound.png) |
+| <img src="screenshots/list.jpg" width="220"> | <img src="screenshots/form-validation.jpg" width="220"> | <img src="screenshots/edit.jpg" width="220"> |
+
+| Detail | Delete dialog | Barcode – product not found |
+|---|---|---|
+| <img src="screenshots/detail.jpg" width="220"> | <img src="screenshots/delete.jpg" width="220"> | <img src="screenshots/lookup-notfound.jpg" width="220"> |
 
 ## One thing I would improve
 
