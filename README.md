@@ -56,7 +56,13 @@ npx expo run:android      # builds and opens the app on the running emulator / c
 
 or, without building: `npx expo start`, then scan the QR code with the **Expo Go** app on an Android phone (same Wi-Fi), or press `a` to open it on the Android emulator.
 
-Or install the APK directly on an Android phone (link in the submission).
+Or install the APK directly on an Android phone (arm64):
+**[Download PocketPantry.apk (Google Drive)](https://drive.google.com/drive/folders/1WDjY7HXFPt_TzPqlAhADY6ghqQWMYQae?usp=sharing)**
+
+## Links
+
+- Screen recording: https://youtube.com/shorts/bZjs7mprcOw
+- Android APK: https://drive.google.com/drive/folders/1WDjY7HXFPt_TzPqlAhADY6ghqQWMYQae?usp=sharing
 
 ## How to run the tests
 
